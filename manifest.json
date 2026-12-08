@@ -1,9 +1,9 @@
 {
-  "stand": "27.11.2026",
-  "n_pulls": 455,
-  "n_evenings": 21,
+  "stand": "08.12.2026",
+  "n_pulls": 496,
+  "n_evenings": 24,
   "from": "01.10.2026",
-  "to": "26.11.2026",
+  "to": "08.12.2026",
   "best": "P3 · 41,6 % Pull 10 15.11",
   "furthest": "P3",
   "pages": [
@@ -35,7 +35,10 @@
     "abende/2026-11-17.html",
     "abende/2026-11-19.html",
     "abende/2026-11-22.html",
-    "abende/2026-11-26.html"
+    "abende/2026-11-26.html",
+    "abende/2026-12-03.html",
+    "abende/2026-12-06.html",
+    "abende/2026-12-08.html"
   ],
   "site": "Silly Rangers",
   "api_changes": [
@@ -83,6 +86,9 @@
     "ztqR: 24 Pulls am 27.10 20:03 – Di, 7/8 Stammspieler",
     "7846: 19 Pulls am 10.11 20:05 – Di, 8/8 Stammspieler",
     "D8MA: 12 Pulls am 22.11 20:04 – So, 8/8 Stammspieler",
-    "GXAw: 15 Pulls am 26.11 20:11 – Do, 7/8 Stammspieler"
+    "GXAw: 15 Pulls am 26.11 20:11 – Do, 7/8 Stammspieler",
+    "FPGk: 13 Pulls am 03.12 20:59 – Do, 7/8 Stammspieler",
+    "R41T: 16 Pulls am 06.12 20:05 – So, 8/8 Stammspieler",
+    "h7jb: 12 Pulls am 08.12 20:31 – Di, 8/8 Stammspieler"
   ]
 }
