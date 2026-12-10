@@ -7,6 +7,6 @@
 - Repository: https://github.com/KamiShifuji/fru
 - Nur Static-Abende (Dienstag, Donnerstag, Sonntag).
 - Zahlen kommen aus FFLogs/Tomestone-Logs, nichts wird geschätzt.
-- Datenzeitraum aktuell: 01.10.2026–08.12.2026 · 496 Pulls · 24 Abende.
+- Datenzeitraum aktuell: 01.10.2026–10.12.2026 · 513 Pulls · 25 Abende.
 
 Inoffizielle Fan-Seite – FINAL FANTASY XIV © SQUARE ENIX
